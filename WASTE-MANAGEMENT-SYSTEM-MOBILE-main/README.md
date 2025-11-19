@@ -1,50 +1,155 @@
-# Welcome to your Expo app 👋
+# CEMD Waste Management System
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A comprehensive web-based portal for the City Environmental Management Department (CEMD) of Mandaluyong City, designed for effective waste monitoring, management, and analytics through geo-tagging and real-time tracking.
 
-## Get started
+## Overview
 
-1. Install dependencies
+This Next.js application serves as an administrator portal for managing solid waste collection, tracking truck locations, analyzing waste patterns, generating reports, and handling emergency situations. The system supports multiple user roles including super-admin, dispatcher, truck drivers, inspectors, and barangay staff.
 
+## Features
+
+### Core Functionality
+- **User Authentication**: Secure login with role-based access control (RBAC)
+- **Real-time Monitoring**: Live tracking of waste collection trucks using geo-tagging
+- **Dashboard**: Comprehensive overview with key metrics and alerts
+- **Route Management**: Plan and assign collection routes to drivers
+- **Staff Management**: Manage employees, drivers, and barangay staff
+- **Truck Management**: Monitor and manage waste collection vehicles
+- **Emergency Response**: Handle and track emergency situations
+- **Notification System**: Real-time notifications for system events
+
+### Analytics & Reporting
+- **Waste Volume Analysis**: Track monthly waste collection trends
+- **Population Impact Analysis**: Correlate population data with waste generation
+- **Predictive Analytics**: ML-powered waste volume predictions using TensorFlow
+- **Performance Metrics**: Monitor collection efficiency and driver performance
+- **Incident Pattern Analysis**: Analyze waste-related incidents by time and location
+- **Heatmaps**: Visualize waste collection density and patterns
+
+### Mapping & Geo-Tagging
+- **Interactive Maps**: MapLibre GL-powered maps for route visualization
+- **Truck Location Tracking**: Real-time GPS tracking of collection vehicles
+- **Barangay Breakdowns**: Detailed waste data by barangay
+- **Incident Mapping**: Visualize reported incidents on the map
+
+### Administrative Tools
+- **Pending Accounts**: Approve new user registrations
+- **Report Management**: Handle pending, in-progress, and resolved reports
+- **Settings**: System configuration and user preferences
+- **Audit Logs**: Track system usage and changes
+
+## Technology Stack
+
+### Frontend
+- **Next.js 15**: React framework with App Router
+- **React 19**: UI library
+- **TypeScript**: Type-safe JavaScript
+- **Tailwind CSS**: Utility-first CSS framework
+- **MapLibre GL**: Open-source mapping library
+- **ApexCharts**: Interactive charts and graphs
+
+### Backend & Database
+- **Supabase**: PostgreSQL database with real-time subscriptions
+- **Supabase Auth**: Authentication and authorization
+
+### AI & Analytics
+- **TensorFlow.js**: Machine learning for predictions
+- **ML Random Forest**: Additional ML algorithms
+
+### Additional Libraries
+- **React PDF Renderer**: Generate PDF reports
+- **React Google reCAPTCHA**: Bot protection
+- **Toastify**: Notification toasts
+- **Jotai**: State management
+- **Iconify**: Icon library
+
+## Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/cemd-waste-management-system.git
+   cd cemd-waste-management-system
+   ```
+
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
+3. **Environment Setup**
+   - Create a `.env.local` file in the root directory
+   - Add your Supabase credentials and other environment variables:
+     ```
+     NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+     NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+     NEXT_PUBLIC_RECAPTCHA_SITE_KEY=your_recaptcha_site_key
+     ```
 
+4. **Run the development server**
    ```bash
-   npx expo start
+   npm run dev
    ```
 
-In the output, you'll find options to open the app in a
+5. **Open your browser**
+   - Navigate to [http://localhost:3000](http://localhost:3000)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Usage
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### User Roles
+- **Super Admin**: Full system access, analytics, and management
+- **Dispatcher**: Route assignment and truck management
+- **Truck Driver**: Collection route execution and reporting
+- **Inspector**: Field inspections and reporting
+- **Barangay Staff**: Local waste management coordination
 
-## Get a fresh project
+### Key Workflows
+1. **Login**: Access the portal with role-specific credentials
+2. **Dashboard**: View system overview and key metrics
+3. **Route Planning**: Create and assign collection routes
+4. **Real-time Tracking**: Monitor truck locations during collection
+5. **Report Generation**: Analyze waste data and generate insights
+6. **Emergency Handling**: Respond to and manage emergency situations
 
-When you're ready, run:
+## Project Structure
 
-```bash
-npm run reset-project
+```
+cemd-waste-management-system/
+├── app/                    # Next.js app directory
+│   ├── dashboard/         # Main dashboard pages
+│   ├── forgot-password/   # Password recovery
+│   └── ...
+├── components/            # Reusable UI components
+│   ├── atoms/            # Basic UI elements
+│   ├── molecule/         # Complex components
+│   ├── layouts/          # Page layouts by role
+│   └── ...
+├── service/              # API service functions
+├── hooks/                # Custom React hooks
+├── helper/               # Utility functions
+├── constant/             # Application constants
+└── wrapper/              # Page wrappers
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Contributing
 
-## Learn more
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-To learn more about developing your project with Expo, look at the following resources:
+## License
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+This project is proprietary software developed for the City Environmental Management Department of Mandaluyong City. All rights reserved.
 
-## Join the community
+## Support
 
-Join our community of developers creating universal apps.
+For technical support or questions, contact:
+- Email: mandaluyongcemd@gmail.com
+- IT Support: Technical Support Team
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Acknowledgments
+
+- City Environmental Management Department (CEMD) of Mandaluyong City
+- Built with Next.js and modern web technologies
+- Powered by Supabase for backend services
