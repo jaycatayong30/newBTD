@@ -1,4 +1,4 @@
-# CEMD Waste Management System
+# Geo-tagging System for Efficient Solid Waste Monitoring in City Environmental Management Department
 
 A comprehensive, integrated waste management solution for the City Environmental Management Department (CEMD) of Mandaluyong City, consisting of a web portal, mobile application, and backend API. The system enables efficient waste collection monitoring, real-time tracking, analytics, and field operations management.
 
