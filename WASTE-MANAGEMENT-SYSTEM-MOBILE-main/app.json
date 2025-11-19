@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "CEMD",
+    "slug": "CEMD",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/splash_logo.png",
+    "scheme": "cemd",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We need your location to track routes",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We need your location in the background to track routes"
+      },
+      "backgroundModes": [
+        "location"
+      ]
+    },
+    "android": {
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyD8_eb4OJCErGRHWxIez5n2UjNnEpTv3tw"
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "FOREGROUND_SERVICE",
+        "ACCESS_BACKGROUND_LOCATION"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/splash_logo.png",
+        "backgroundColor": "#0f9d57"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.jaycatayong30.CEMD"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/splash_logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash_logo.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#0f9d57"
+        }
+      ],
+      "expo-background-task",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "83c70fc7-94c0-414d-947e-3fee5e15345f"
+      }
+    }
+  }
+}

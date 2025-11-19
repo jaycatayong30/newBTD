@@ -1,0 +1,11 @@
+
+*.js linguist-generated=true
+dist/* linguist-vendored
+build/* linguist-vendored
+.next/* linguist-vendored
+ios/* linguist-vendored
+android/* linguist-vendored
+
+
+
+
